@@ -1,0 +1,4 @@
+# Progress
+
+- 13 Dec 2026, Session 0 (design, in chat): question fixed, data checked, folder set up. Next: Session 1.
+- 13 Dec 2026, Session 1 (setup and Greek check): git repo started; empty .venv made (nothing installed, the script only uses built-in Python); .gitignore already fine. Downloaded migr_emi1ctz and migr_imm1ctz from Eurostat (five countries, own citizens, both sexes, all ages, COMPLET) into data/raw/ (not tracked by git). src/check_greek_totals.py turns them into data/flows.csv (104 rows, flags kept). Greek 2010-2024 sums: 772,296 left and 473,042 arrived = 61.3 arrivals per 100 departures. Both match notes/design.md exactly. The ministry's 773,296 departures is still 1,000 higher than Eurostat; no explanation found in the data. Only flag on Greece 2008-2024 is 'b' on arrivals in 2016. No year is missing. Not done: no commit yet (waiting for Penelope's GitHub no-reply address). STOP reached. Next: Session 2 (comparability).
