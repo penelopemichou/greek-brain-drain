@@ -27,3 +27,5 @@
   - Fits the idea that part of the 2023-2024 rise comes from how arrivals are split by citizenship. Does not prove it or give a size.
   - README: caution paragraph on 2023-2024, softer sentence 4, revision match called a strong inference for citizens, note that the working files hold four other countries' ratios that must not be ranked.
   - Committed on this computer only. Nothing pushed. STOP reached.
+- 16 Dec 2026, first push: all four commits (up to b9f69af) pushed to a PRIVATE GitHub repository, https://github.com/penelopemichou/greek-brain-drain, after a yes. Making it public is a separate decision, not taken yet.
+- 16 Dec 2026, README wording: says the decision that triggered the stop rule came after seeing results, limits "does not count Greeks arriving" to 2022-2024, and lists the all-nationalities totals used in two checks. No numbers changed. Pushed to the private repository.

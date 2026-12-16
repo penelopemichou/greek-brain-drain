@@ -32,8 +32,8 @@ Post-hoc means chosen after seeing the results. The other two windows were fixed
 
 ## Caution on 2023-2024
 
-These two years lift the result from 53 to 61, so we checked them (post-hoc). ELSTAT does not count Greeks arriving: it estimates
-how arrivals split by citizenship, mainly from census data. Greek citizens were 33.6% of all arrivals in 2022, 39.5% in 2023 and
+These two years lift the result from 53 to 61, so we checked them (post-hoc). For 2022-2024, ELSTAT does not count Greeks
+arriving: it estimates how arrivals split by citizenship, mainly from census data. Greek citizens were 33.6% of all arrivals in 2022, 39.5% in 2023 and
 39.3% in 2024, so the share is flat from 2023 but not from 2022. From 2008 to 2021 it moved between 24.8% and 50.0%. Part of the
 2023-2024 rise in Greek arrivals could come from how the total is split, but these numbers do not prove it or show how much.
 ([Yearly shares](data/greek_share_of_arrivals.csv), [details](notes/comparability.md).)
@@ -60,11 +60,13 @@ The ministry's departures figure is 1,000 higher than Eurostat's. We found no ex
 ## Why there is no comparison with other countries
 
 One was planned. A rule written before any comparison was computed said to drop it if too few countries counted people in the
-same way throughout. Too few did, so this version cannot say whether Greece is unusual.
+same way throughout. Too few did, so this version cannot say whether Greece is unusual. The decision that triggered the rule,
+counting one country's 2018 change of data source, was made after seeing the results.
 
 ## Sources
 
 - Eurostat, `migr_emi1ctz` (leaving) and `migr_imm1ctz` (arriving), updated 28 November 2026: own citizens, both sexes, all ages.
+  Two checks also use the totals for all nationalities in Greece.
 - ELSTAT, [migration flows and methodological notes](https://www.statistics.gr/en/statistics/-/publication/SPO15/-), 2016 and 18 December 2025.
 - Related reading: OECD (2026), [A Review of Greek Emigrants](https://doi.org/10.1787/729f06a5-en).
 
