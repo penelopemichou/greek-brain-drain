@@ -11,8 +11,8 @@ Sources read:
 - ELSTAT notes linked from it: the 2016 note ("estimated migration flows of 2016", documentID 294416) and
   the 18 Dec 2025 note on flows 2022-2024 (documentID 579940), both on statistics.gr (SPO15)
 - Not read: the national pages for PT, ES, IT and IE (CSO, INE, INE-PT, Istat), because CLAUDE.md lists
-  only Eurostat, ELSTAT and OECD as sources. I also did not read ELSTAT's 14-page note on the 2012-2021
-  population revision.
+  only Eurostat, ELSTAT and OECD as sources. ELSTAT's note on the 2012-2021 population
+  revision was read later, in Session 3 (section 6).
 
 ## 1. Flags on own-citizen rows (b = break in series, e = estimated)
 
@@ -58,8 +58,8 @@ From ELSTAT's note of 18 Dec 2025:
 - From 2022, emigration again comes from a regression on German data, and immigration from the model plus Ministry of Migration administrative data.
 
 So Greek emigration, the bottom of our ratio, is made three different ways inside 2010-2024: the old method for 2010, a
-leftover for 2011-2021 and the German model for 2022-2024. Eurostat shows no flag for this. I have not checked that
-the Eurostat figures (updated Nov 2026) already include the revision. That is likely but unverified.
+leftover for 2011-2021 and the German model for 2022-2024. Eurostat shows no flag for this. The Eurostat
+figures do include the revision (checked on 16 Dec 2026, section 6).
 **For the chat:** does this count under the rule?
 
 ## 5. Where this leaves the stop rule (fewer than 3 of 4 comparable in 2010-2020)
@@ -67,3 +67,35 @@ the Eurostat figures (updated Nov 2026) already include the revision. That is li
 - Flags alone: PT, ES and IT have no break flag in 2010-2020, and IE does (2011). That leaves 3 of 4, exactly at the line.
 - If Italy's 2018 change of source counts, only PT and ES are left, 2 of 4, and the rule says to publish the Greek explainer only.
 - That choice decides the outcome, so it belongs in the chat. I have not applied it.
+- **Decided in the chat, 16 Dec 2026:** Italy's change counts, so the stop rule applies (amendment in notes/design.md).
+
+## 6. Session 3 check, 16 Dec 2026: is ELSTAT's revision in Eurostat's figures?
+
+**Yes.** ELSTAT's note "Population Revision for the Intercensal years 2012-2021" (18 Dec 2025, section A.6) lists yearly
+departures before and after the revision, for all nationalities together. Eurostat's all-nationalities total for Greece
+equals the **revised** figure in all 11 years, 2011-2021, and never the old one. It also equals ELSTAT's latest figures for 2022-2024.
+Example, 2021: old 79,596, revised 92,775, Eurostat 92,775. Run src/check_revision.py to see every year.
+
+One limit: ELSTAT's table does not show Greek citizens separately. The Greek-citizen rows come from the same Eurostat table
+and the same update, so they should be on the revised basis too, but that last step is inferred.
+
+Also seen: Eurostat's all-nationalities departures for Greece have break flags in 2008 and 2010, so the "2008-2010" period may
+not be one single method. Greek citizens' departures jump from 28,301 (2010) to 61,268 (2011), exactly where the method changes.
+
+## 7. For the chat: the 2023-2024 rise in Greek arrivals (post-hoc, not proven)
+
+ELSTAT's note on 2022-2024 says immigrants **and** people seeking international protection are split by citizenship using 2021 census data.
+
+| | 2022 | 2023 | 2024 |
+|---|---|---|---|
+| Immigrants, without protection cases (ELSTAT) | 56,722 | 65,176 | 70,348 |
+| International protection (ELSTAT) | 17,122 | 46,095 | 56,066 |
+| Greek citizens arriving (Eurostat) | 32,017 | 46,091 | 51,993 |
+| Greeks as % of the first row | 56.4 | 70.7 | 73.9 |
+| Greeks as % of the first two rows together | 43.4 | 41.4 | 41.1 |
+
+- From 2022 to 2024 Greek arrivals rose by 19,976, but all immigration without protection cases rose by only 13,626.
+- Greeks stay close to a fixed share (41-43%) of the two groups added together.
+- This is what we would see if a census share were applied to a total that includes protection cases. If so, part of the rise in
+  "returning Greeks" would come from more asylum cases, not more Greeks. ELSTAT does not say this, and I have not confirmed it.
+- It matters because 2023 and 2024 move the headline from 53 to 61 per 100.

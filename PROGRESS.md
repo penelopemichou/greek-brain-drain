@@ -11,3 +11,12 @@
   - Later revision (ELSTAT, Dec 2025): Greek emigration for 2011-2021 was re-estimated as a leftover from the population equation, with no Eurostat flag. Not checked whether Eurostat's numbers include it.
   - Stop rule: by flags alone, 3 of 4 comparison countries are comparable in 2010-2020 (exactly the line). If Italy's 2018 source change counts, it is 2 of 4, so the Greek explainer only. NOT decided: for the chat. Also for the chat: whether Greece's own 2016 flag and the 2011-2021 emigration revision matter.
   - National pages for PT, ES, IT, IE not read (CLAUDE.md lists only Eurostat, ELSTAT, OECD). STOP reached. Next: take the open questions to the chat before Session 3.
+- 16 Dec 2026, Session 2 commit: cb234b6.
+- 16 Dec 2026, Session 3 (Greek explainer):
+  - Decision from the chat recorded in notes/design.md: Italy's 2018 source change counts, 2 of 4 comparable, stop rule applies, Greek explainer only.
+  - Revision check: Eurostat's Greek departures DO include ELSTAT's Dec 2025 revision. All 11 years, 2011-2021, match the revised all-nationalities totals (src/check_revision.py). Needed one extra small download, approved first. For Greek citizens alone this is inferred, because ELSTAT's table covers all nationalities.
+  - Table (output/greece_windows.csv), arrivals per 100 departures: 2010-2020 50.6, 2010-2022 53.3 (post-hoc window), 2010-2024 61.3.
+  - Chart (output/greece_by_year.svg) with three method periods marked. README.md has the five sentences, chart and table. Greece only.
+  - FOR THE CHAT, before publishing: the 2023-2024 rise in Greek arrivals may partly come from how ELSTAT splits arrivals by citizenship (notes/comparability.md, section 7). Not proven, and not in the README.
+  - FOR THE CHAT, before any push: the Session 2 working files still hold the other countries' numbers (data/flows.csv, data/measure_windows.csv, notes/comparability.md, this file), also in the git history. They would be public after a push.
+  - Session 3 committed on this computer only. Nothing pushed. STOP reached.

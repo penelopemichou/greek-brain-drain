@@ -44,3 +44,19 @@ Destination countries, age, cost, population rates.
 
 ## Existing work
 OECD (2026), A Review of Greek Emigrants. https://doi.org/10.1787/729f06a5-en
+
+## Amendment, 16 Dec 2026 (decided in the chat, after seeing the Session 2 results)
+**Decision:** Italy's 2018 change of source counts as a change in how its own citizens' moves are counted.
+Eurostat's metadata says: "Municipality registers up to 2017. Basic Register of Individuals alligned with
+Census from 2018 onward."
+
+**Effect:** in 2010-2020, Ireland (break flag, 2011) and Italy (source change, 2018) are not comparable.
+Only 2 of the 4 comparison countries (Portugal and Spain) are left, fewer than the 3 required.
+The stop rule applies: publish the Greek explainer only. No other country appears in any output.
+
+**What this means for the question:** version 1 answers "what does the number mean?". It does not answer
+"is Greece unusual?".
+
+**Post-hoc additions (chosen after seeing results):**
+- a third Greek window, 2010-2022, next to the two fixed windows
+- marking on the chart the three ways Greek departures are estimated (up to 2010, 2011-2021, 2022-2024)

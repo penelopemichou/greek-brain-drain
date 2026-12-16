@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 730" width="920" height="730" role="img" aria-label="Line chart of Greek citizens leaving and arriving each year from 2008 to 2024, and arrivals per 100 departures" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="920" height="730" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-size="21" fill="#191919" text-anchor="start" font-weight="600">More Greeks left than arrived every year from 2010 to 2022</text>
+<text x="24.0" y="58.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">Greek citizens moving out of and into Greece, 2008-2024. Official estimates, not a register count.</text>
+<text x="70.0" y="92.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">How departures were estimated</text>
+<text x="132.6" y="116.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">2008-2010</text>
+<text x="132.6" y="133.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">Older estimates</text>
+<text x="425.0" y="116.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">2011-2021</text>
+<text x="425.0" y="133.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">Worked out from population change,</text>
+<text x="425.0" y="150.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">revised in December 2025</text>
+<text x="717.4" y="116.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">2022-2024</text>
+<text x="717.4" y="133.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">Model based on</text>
+<text x="717.4" y="150.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">German data</text>
+<rect x="195.3" y="190" width="459.4" height="230" fill="#f5f5f5"/>
+<rect x="195.3" y="490" width="459.4" height="160" fill="#f5f5f5"/>
+<text x="24.0" y="178.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">People per year</text>
+<line x1="70.0" y1="420.0" x2="780.0" y2="420.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="62.0" y="424.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<line x1="70.0" y1="362.5" x2="780.0" y2="362.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62.0" y="366.5" font-size="12" fill="#666666" text-anchor="end" font-weight="400">20K</text>
+<line x1="70.0" y1="305.0" x2="780.0" y2="305.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62.0" y="309.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">40K</text>
+<line x1="70.0" y1="247.5" x2="780.0" y2="247.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62.0" y="251.5" font-size="12" fill="#666666" text-anchor="end" font-weight="400">60K</text>
+<line x1="70.0" y1="190.0" x2="780.0" y2="190.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62.0" y="194.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">80K</text>
+<text x="24.0" y="474.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Arrivals per 100 departures</text>
+<line x1="70.0" y1="650.0" x2="780.0" y2="650.0" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="70.0" y1="610.0" x2="780.0" y2="610.0" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="70.0" y1="530.0" x2="780.0" y2="530.0" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="70.0" y1="490.0" x2="780.0" y2="490.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="62.0" y="654.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<text x="62.0" y="614.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">50</text>
+<text x="62.0" y="574.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">100</text>
+<text x="62.0" y="534.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">150</text>
+<text x="62.0" y="494.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">200</text>
+<line x1="70.0" y1="570.0" x2="780.0" y2="570.0" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="790.0" y="568.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">100: as many</text>
+<text x="790.0" y="583.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">arrived as left</text>
+<line x1="195.3" y1="102.0" x2="195.3" y2="420.0" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="195.3" y1="490.0" x2="195.3" y2="650.0" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="654.7" y1="102.0" x2="654.7" y2="420.0" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="654.7" y1="490.0" x2="654.7" y2="650.0" stroke="#c2c2c2" stroke-width="1"/>
+<polyline points="90.9,365.1 132.6,363.1 174.4,338.6 216.2,243.9 257.9,216.7 299.7,227.2 341.5,248.9 383.2,246.0 425.0,243.6 466.8,245.2 508.5,254.7 550.3,266.4 592.1,301.8 633.8,300.7 675.6,304.6 717.4,313.8 759.1,327.6" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90.9" cy="365.1" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2008, left: 19,088</title></circle>
+<circle cx="132.6" cy="363.1" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2009, left: 19,799</title></circle>
+<circle cx="174.4" cy="338.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2010, left: 28,301</title></circle>
+<circle cx="216.2" cy="243.9" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2011, left: 61,268</title></circle>
+<circle cx="257.9" cy="216.7" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2012, left: 70,696</title></circle>
+<circle cx="299.7" cy="227.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2013, left: 67,057</title></circle>
+<circle cx="341.5" cy="248.9" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2014, left: 59,525</title></circle>
+<circle cx="383.2" cy="246.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2015, left: 60,516</title></circle>
+<circle cx="425.0" cy="243.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2016, left: 61,368</title></circle>
+<circle cx="466.8" cy="245.2" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2017, left: 60,816</title></circle>
+<circle cx="508.5" cy="254.7" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2018, left: 57,495</title></circle>
+<circle cx="550.3" cy="266.4" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2019, left: 53,415</title></circle>
+<circle cx="592.1" cy="301.8" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2020, left: 41,111</title></circle>
+<circle cx="633.8" cy="300.7" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2021, left: 41,505</title></circle>
+<circle cx="675.6" cy="304.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2022, left: 40,151</title></circle>
+<circle cx="717.4" cy="313.8" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2023, left: 36,931</title></circle>
+<circle cx="759.1" cy="327.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>2024, left: 32,141</title></circle>
+<polyline points="90.9,347.9 132.6,354.5 174.4,347.9 216.2,342.3 257.9,344.7 299.7,343.4 341.5,335.2 383.2,332.4 425.0,331.6 466.8,328.7 508.5,327.4 550.3,322.0 592.1,360.0 633.8,338.4 675.6,328.0 717.4,287.5 759.1,270.5" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90.9" cy="347.9" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2008, arrived: 25,070</title></circle>
+<circle cx="132.6" cy="354.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2009, arrived: 22,790</title></circle>
+<circle cx="174.4" cy="347.9" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2010, arrived: 25,078</title></circle>
+<circle cx="216.2" cy="342.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2011, arrived: 27,043</title></circle>
+<circle cx="257.9" cy="344.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2012, arrived: 26,194</title></circle>
+<circle cx="299.7" cy="343.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2013, arrived: 26,644</title></circle>
+<circle cx="341.5" cy="335.2" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2014, arrived: 29,503</title></circle>
+<circle cx="383.2" cy="332.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2015, arrived: 30,460</title></circle>
+<circle cx="425.0" cy="331.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2016, arrived: 30,747</title></circle>
+<circle cx="466.8" cy="328.7" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2017, arrived: 31,743</title></circle>
+<circle cx="508.5" cy="327.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2018, arrived: 32,199</title></circle>
+<circle cx="550.3" cy="322.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2019, arrived: 34,074</title></circle>
+<circle cx="592.1" cy="360.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2020, arrived: 20,864</title></circle>
+<circle cx="633.8" cy="338.4" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2021, arrived: 28,392</title></circle>
+<circle cx="675.6" cy="328.0" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2022, arrived: 32,017</title></circle>
+<circle cx="717.4" cy="287.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2023, arrived: 46,091</title></circle>
+<circle cx="759.1" cy="270.5" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>2024, arrived: 51,993</title></circle>
+<polyline points="90.9,544.9 132.6,557.9 174.4,579.1 216.2,614.7 257.9,620.4 299.7,618.2 341.5,610.3 383.2,609.7 425.0,609.9 466.8,608.2 508.5,605.2 550.3,599.0 592.1,609.4 633.8,595.3 675.6,586.2 717.4,550.2 759.1,520.6" fill="none" stroke="#444444" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90.9" cy="544.9" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2008, arrivals per 100 departures: 131</title></circle>
+<circle cx="132.6" cy="557.9" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2009, arrivals per 100 departures: 115</title></circle>
+<circle cx="174.4" cy="579.1" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2010, arrivals per 100 departures: 89</title></circle>
+<circle cx="216.2" cy="614.7" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2011, arrivals per 100 departures: 44</title></circle>
+<circle cx="257.9" cy="620.4" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2012, arrivals per 100 departures: 37</title></circle>
+<circle cx="299.7" cy="618.2" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2013, arrivals per 100 departures: 40</title></circle>
+<circle cx="341.5" cy="610.3" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2014, arrivals per 100 departures: 50</title></circle>
+<circle cx="383.2" cy="609.7" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2015, arrivals per 100 departures: 50</title></circle>
+<circle cx="425.0" cy="609.9" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2016, arrivals per 100 departures: 50</title></circle>
+<circle cx="466.8" cy="608.2" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2017, arrivals per 100 departures: 52</title></circle>
+<circle cx="508.5" cy="605.2" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2018, arrivals per 100 departures: 56</title></circle>
+<circle cx="550.3" cy="599.0" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2019, arrivals per 100 departures: 64</title></circle>
+<circle cx="592.1" cy="609.4" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2020, arrivals per 100 departures: 51</title></circle>
+<circle cx="633.8" cy="595.3" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2021, arrivals per 100 departures: 68</title></circle>
+<circle cx="675.6" cy="586.2" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2022, arrivals per 100 departures: 80</title></circle>
+<circle cx="717.4" cy="550.2" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2023, arrivals per 100 departures: 125</title></circle>
+<circle cx="759.1" cy="520.6" r="4" fill="#444444" stroke="#ffffff" stroke-width="2"><title>2024, arrivals per 100 departures: 162</title></circle>
+<text x="783.1" y="331.6" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Left 32,141</text>
+<text x="783.1" y="274.5" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Arrived 51,993</text>
+<text x="257.9" y="205.7" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">70,696</text>
+<text x="425.0" y="351.6" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">break flag*</text>
+<text x="174.4" y="599.1" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">89</text>
+<text x="257.9" y="640.4" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">37</text>
+<text x="675.6" y="606.2" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">80</text>
+<text x="783.1" y="524.6" font-size="13" fill="#191919" text-anchor="start" font-weight="600">162</text>
+<text x="90.9" y="668.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2008</text>
+<text x="90.9" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2008</text>
+<text x="174.4" y="668.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2010</text>
+<text x="174.4" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2010</text>
+<text x="257.9" y="668.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2012</text>
+<text x="257.9" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2012</text>
+<text x="341.5" y="668.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2014</text>
+<text x="341.5" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2014</text>
+<text x="425.0" y="668.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2016</text>
+<text x="425.0" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2016</text>
+<text x="508.5" y="668.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2018</text>
+<text x="508.5" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2018</text>
+<text x="592.1" y="668.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2020</text>
+<text x="592.1" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2020</text>
+<text x="675.6" y="668.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2022</text>
+<text x="675.6" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2022</text>
+<text x="759.1" y="668.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2024</text>
+<text x="759.1" y="438.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2024</text>
+<text x="24.0" y="694.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">*Eurostat marks a break in the arrivals series in 2016, when people in Greece because of the refugee crisis were added.</text>
+<text x="24.0" y="712.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">Source: Eurostat migr_emi1ctz and migr_imm1ctz (updated 28 Nov 2026); methods from ELSTAT notes, 2016 and Dec 2025.</text>
+</svg>
