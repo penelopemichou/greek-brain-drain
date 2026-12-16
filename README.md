@@ -4,10 +4,6 @@ In December 2026 the Greek Labour Ministry was [reported](https://iefimerida.gr/
 as saying that 773,296 Greeks left in 2010-2024 and 473,042 returned. This small project checks that claim against
 public Eurostat data and explains what it can and cannot tell us.
 
-> **Note on the working files.** Files in `data/` and `notes/`, and `PROGRESS.md`, also hold ratios for four other countries
-> from an earlier step. Those ratios are not comparable, with each other or with Greece, and must not be ranked.
-> See [why there is no comparison](#why-there-is-no-comparison-with-other-countries).
-
 ## In five sentences
 
 1. "Six in ten" compares two totals: for every 100 Greek citizens who left Greece in 2010-2024, about 61 Greek citizens moved in.
@@ -32,8 +28,9 @@ Post-hoc means chosen after seeing the results. The other two windows were fixed
 
 ## Caution on 2023-2024
 
-These two years lift the result from 53 to 61, so we checked them (post-hoc). For 2022-2024, ELSTAT does not count Greeks
-arriving: it estimates how arrivals split by citizenship, mainly from census data. Greek citizens were 33.6% of all arrivals in 2022, 39.5% in 2023 and
+These two years lift the result from 53 to 61, so we checked them (post-hoc). For 2022-2024, ELSTAT, the Greek statistics
+office, does not count Greeks arriving: it estimates how arrivals split by citizenship, mainly from census data. If that split
+were stable, the Greek share of arrivals would stay about the same. Greek citizens were 33.6% of all arrivals in 2022, 39.5% in 2023 and
 39.3% in 2024, so the share is flat from 2023 but not from 2022. From 2008 to 2021 it moved between 24.8% and 50.0%. Part of the
 2023-2024 rise in Greek arrivals could come from how the total is split, but these numbers do not prove it or show how much.
 ([Yearly shares](data/greek_share_of_arrivals.csv), [details](notes/comparability.md).)
@@ -62,6 +59,9 @@ The ministry's departures figure is 1,000 higher than Eurostat's. We found no ex
 One was planned. A rule written before any comparison was computed said to drop it if too few countries counted people in the
 same way throughout. Too few did, so this version cannot say whether Greece is unusual. The decision that triggered the rule,
 counting one country's 2018 change of data source, was made after seeing the results.
+
+> **Note on the working files.** Files in `data/` and `notes/`, and `PROGRESS.md`, also hold ratios for four other countries
+> from an earlier step. Those ratios are not comparable, with each other or with Greece, and must not be ranked.
 
 ## Sources
 
