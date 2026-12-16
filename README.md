@@ -4,12 +4,16 @@ In December 2026 the Greek Labour Ministry was [reported](https://iefimerida.gr/
 as saying that 773,296 Greeks left in 2010-2024 and 473,042 returned. This small project checks that claim against
 public Eurostat data and explains what it can and cannot tell us.
 
+> **Note on the working files.** Files in `data/` and `notes/`, and `PROGRESS.md`, also hold ratios for four other countries
+> from an earlier step. Those ratios are not comparable, with each other or with Greece, and must not be ranked.
+> See [why there is no comparison](#why-there-is-no-comparison-with-other-countries).
+
 ## In five sentences
 
 1. "Six in ten" compares two totals: for every 100 Greek citizens who left Greece in 2010-2024, about 61 Greek citizens moved in.
 2. It does not mean that six in ten of the people who left came back, because the data do not follow individuals.
 3. The number depends on the years you choose: it is 51 for 2010-2020, 53 for 2010-2022 and 61 for 2010-2024.
-4. More Greeks left than arrived in every year from 2010 to 2022, and more arrived than left in 2023 and 2024.
+4. More Greeks left than arrived in every year from 2010 to 2022, while official figures show more arrivals than departures in 2023 and 2024.
 5. Both totals are official estimates, and the way departures are estimated changed after 2010 and again after 2021, so jumps between those years may partly come from the method.
 
 ## Chart
@@ -26,6 +30,14 @@ public Eurostat data and explains what it can and cannot tell us.
 
 Post-hoc means chosen after seeing the results. The other two windows were fixed beforehand.
 
+## Caution on 2023-2024
+
+These two years lift the result from 53 to 61, so we checked them (post-hoc). ELSTAT does not count Greeks arriving: it estimates
+how arrivals split by citizenship, mainly from census data. Greek citizens were 33.6% of all arrivals in 2022, 39.5% in 2023 and
+39.3% in 2024, so the share is flat from 2023 but not from 2022. From 2008 to 2021 it moved between 24.8% and 50.0%. Part of the
+2023-2024 rise in Greek arrivals could come from how the total is split, but these numbers do not prove it or show how much.
+([Yearly shares](data/greek_share_of_arrivals.csv), [details](notes/comparability.md).)
+
 ## What the number cannot say
 
 - whether the same people came back
@@ -37,10 +49,11 @@ Post-hoc means chosen after seeing the results. The other two windows were fixed
 
 - **Departures, 2008-2010:** older ELSTAT estimates.
 - **Departures, 2011-2021:** what is left over once births, deaths and arrivals are taken out of the change in population. ELSTAT
-  revised these years in December 2025, and Eurostat's figures include that revision.
+  revised these years in December 2025. Eurostat's totals for all nationalities match the revised figures exactly. That the
+  figures for Greek citizens include the revision too is a strong inference, not a direct match.
 - **Departures, 2022-2024:** a model based on German data on arrivals from Greece.
-- **Arrivals:** mostly a model, plus administrative data on refugees. ELSTAT then splits the total by citizenship using
-  census shares. Eurostat marks a break in 2016, the year ELSTAT added people in Greece because of the refugee crisis.
+- **Arrivals:** mostly a model, plus administrative data on refugees. The split by citizenship is also estimated,
+  mainly from census data. Eurostat marks a break in 2016, the year ELSTAT added people in Greece because of the refugee crisis.
 
 The ministry's departures figure is 1,000 higher than Eurostat's. We found no explanation. The returns figure matches exactly.
 

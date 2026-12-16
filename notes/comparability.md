@@ -84,6 +84,8 @@ not be one single method. Greek citizens' departures jump from 28,301 (2010) to 
 
 ## 7. For the chat: the 2023-2024 rise in Greek arrivals (post-hoc, not proven)
 
+Followed up in section 8.
+
 ELSTAT's note on 2022-2024 says immigrants **and** people seeking international protection are split by citizenship using 2021 census data.
 
 | | 2022 | 2023 | 2024 |
@@ -99,3 +101,24 @@ ELSTAT's note on 2022-2024 says immigrants **and** people seeking international 
 - This is what we would see if a census share were applied to a total that includes protection cases. If so, part of the rise in
   "returning Greeks" would come from more asylum cases, not more Greeks. ELSTAT does not say this, and I have not confirmed it.
 - It matters because 2023 and 2024 move the headline from 53 to 61 per 100.
+
+## 8. Session 4 check, 16 Dec 2026: Greek citizens' share of all arrivals (post-hoc)
+
+Eurostat migr_imm1ctz, Greece: own citizens divided by all citizenships. Made by src/check_greek_share.py.
+
+| Year | Share % | Year | Share % | Year | Share % |
+|---|---|---|---|---|---|
+| 2008 | 37.7 | 2014 | 50.0 | 2020 | 24.8 |
+| 2009 | 38.9 | 2015 | 47.3 | 2021 | 49.7 |
+| 2010 | 41.5 | 2016 | 26.3 | 2022 | 33.6 |
+| 2011 | 45.0 | 2017 | 28.3 | 2023 | 39.5 |
+| 2012 | 45.0 | 2018 | 26.9 | 2024 | 39.3 |
+| 2013 | 46.0 | 2019 | 26.3 | | |
+
+- **Is it flat from 2022? No.** It rises 6 points from 2022 to 2023. It is flat only from 2023 to 2024.
+- **Without people from Ukraine under temporary protection** (ELSTAT splits them separately): 43.4, 41.4 and 41.1. Steadier, not identical.
+- **Did it move in earlier years? Yes**, between 24.8 and 50.0, with the biggest jumps in 2016 (-21.0 points), 2021 (+24.9) and 2022 (-16.1).
+- A steady share is not special to 2022-2024: it was also steady in 2011-2012 (45.0 both years) and in 2016-2020 (24.8 to 28.3).
+- **What this supports:** it fits the idea in section 7, that part of the rise comes from how the total is split.
+- **What it does not show:** that this is the cause, or how large the effect is.
+- All-citizenship arrivals carry break flags in 2011, 2015 and 2016. Own-citizen arrivals carry one only in 2016.

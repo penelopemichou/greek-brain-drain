@@ -20,3 +20,10 @@
   - FOR THE CHAT, before publishing: the 2023-2024 rise in Greek arrivals may partly come from how ELSTAT splits arrivals by citizenship (notes/comparability.md, section 7). Not proven, and not in the README.
   - FOR THE CHAT, before any push: the Session 2 working files still hold the other countries' numbers (data/flows.csv, data/measure_windows.csv, notes/comparability.md, this file), also in the git history. They would be public after a push.
   - Session 3 committed on this computer only. Nothing pushed. STOP reached.
+- 16 Dec 2026, Session 3 commit: 9645b38.
+- 16 Dec 2026, Session 4 (small check and README wording):
+  - Downloaded migr_imm1ctz for Greece, all citizenships, 2008-2024, for this check only (not in git). Yearly shares: data/greek_share_of_arrivals.csv, made by src/check_greek_share.py. Post-hoc.
+  - Greek citizens' share of all arrivals: 2022 33.6%, 2023 39.5%, 2024 39.3%. NOT flat from 2022, flat only 2023 to 2024. Without Ukraine temporary protection: 43.4, 41.4, 41.1. Earlier years moved between 24.8% and 50.0%.
+  - Fits the idea that part of the 2023-2024 rise comes from how arrivals are split by citizenship. Does not prove it or give a size.
+  - README: caution paragraph on 2023-2024, softer sentence 4, revision match called a strong inference for citizens, note that the working files hold four other countries' ratios that must not be ranked.
+  - Committed on this computer only. Nothing pushed. STOP reached.
