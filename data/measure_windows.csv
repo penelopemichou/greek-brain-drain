@@ -1,0 +1,11 @@
+window,geo,left,arrived,per_100,flags_in_window,b_flag_in_window,missing_years
+2010-2020,EL,621568,314549,50.6,arrived 2016 b,yes,
+2010-2020,PT,400076,243230,60.8,left 2013 e; left 2014 e; left 2016 e; left 2017 e,no,
+2010-2020,ES,798744,584612,73.2,,no,
+2010-2020,IT,1025995,434100,42.3,,no,
+2010-2020,IE,387635,295005,76.1,left 2011 b; arrived 2011 b,yes,
+2010-2024,EL,772296,473042,61.3,arrived 2016 b,yes,
+2010-2024,PT,723262,602867,83.4,left 2013 e; left 2014 e; left 2016 e; left 2017 e,no,
+2010-2024,ES,1360021,1155981,85.0,left 2021 b; arrived 2021 b,yes,
+2010-2024,IT,1474837,703103,47.7,,no,
+2010-2024,IE,509146,413914,81.3,left 2011 b; arrived 2011 b,yes,
